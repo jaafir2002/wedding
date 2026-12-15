@@ -1,5 +1,5 @@
 /* =========================================================
-   JAA & AALIY — SUBPAGE RUNTIME
+   JAA & ALIYAH — SUBPAGE RUNTIME
    Curtain transitions · nav · menu · page features
    ========================================================= */
 (function () {

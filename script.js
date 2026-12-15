@@ -1,5 +1,5 @@
 /* =========================================================
-   JAA & AALIY — WEDDING INVITATION
+   JAA & ALIYAH — WEDDING INVITATION
    GSAP + ScrollTrigger + Lenis · vanilla JS
    ========================================================= */
 (function () {
