@@ -142,22 +142,22 @@
   function downloadICS(kind) {
     const data = kind === 'ceremony'
       ? {
-          title: 'Jaa & Aaliy — Ceremony',
+          title: 'Jamal weds Aaliy — Ceremony',
           start: '20280718T050000Z', end: '20280718T073000Z',
           loc: 'The Grand Hall, 123 Celebration Avenue, Chennai, India',
-          desc: 'Wedding ceremony of Jaa & Aaliy.'
+          desc: 'Wedding ceremony of Jamal weds Aaliy.'
         }
       : {
-          title: 'Jaa & Aaliy — Reception',
+          title: 'Jamal weds Aaliy — Reception',
           start: '20280718T130000Z', end: '20280718T180000Z',
           loc: 'The Garden Villa, 42 Orchard Crescent, Chennai, India',
-          desc: 'Wedding reception of Jaa & Aaliy.'
+          desc: 'Wedding reception of Jamal weds Aaliy.'
         };
 
     const ics = [
-      'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Jaa & Aaliy//Wedding//EN',
+      'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Jamal weds Aaliy//Wedding//EN',
       'BEGIN:VEVENT',
-      'UID:' + kind + '-jaa-aaliy@wedding',
+      'UID:' + kind + '-jamal-aaliy@wedding',
       'DTSTAMP:20280101T000000Z',
       'DTSTART:' + data.start,
       'DTEND:' + data.end,
@@ -171,7 +171,7 @@
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = 'jaa-aaliy-' + kind + '.ics';
+    a.download = 'jamal-aaliy-' + kind + '.ics';
     document.body.appendChild(a);
     a.click();
     document.body.removeChild(a);
